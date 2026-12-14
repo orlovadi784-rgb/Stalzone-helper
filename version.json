@@ -1,6 +1,5 @@
 {
-  "version": "v2.3",
-  "url": "https://github.com/orlovadi784-rgb/Stalzone-helper/releases/download/v2.3/STALZONE.helper.exe",
-  "notes": "Сохранение настроек, вкладка «Разное»"
+  "version": "v2.4",
+  "url": "https://github.com/orlovadi784-rgb/Stalzone-helper/releases/download/v2.4/STALZONE.helper.exe",
+  "notes": "Исправлено зависание при обновлении, обход кэша GitHub"
 }
-
